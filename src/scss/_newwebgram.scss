@@ -76,3 +76,104 @@
     transition-duration: .2s;
   }
 }
+
+
+/* NewWebGram — chat list, conversation surface and message composer */
+.night #column-left {
+  background: linear-gradient(180deg, #19132b 0%, #120e20 100%);
+  border: 1px solid rgba(185, 157, 255, .12);
+}
+
+.night #column-left .sidebar-header {
+  background: rgba(25, 19, 43, .82);
+}
+
+.night .chatlist {
+  background: transparent;
+}
+
+.night .chatlist-chat {
+  border-radius: 14px;
+  margin: 2px 7px;
+  width: calc(100% - 14px);
+  overflow: hidden;
+}
+
+.night .chatlist-chat:hover {
+  background: rgba(167, 139, 250, .10) !important;
+}
+
+.night .chatlist-chat.active {
+  background: linear-gradient(105deg, rgba(139, 92, 246, .24), rgba(91, 61, 150, .13)) !important;
+  box-shadow: inset 3px 0 0 #a78bfa;
+}
+
+.night .chatlist-chat .dialog-title,
+.night .sidebar-header__title {
+  letter-spacing: .01em;
+}
+
+.night #column-center {
+  background-color: #100d1c;
+}
+
+.night #column-center .chat {
+  background-color: #100d1c;
+}
+
+.night #column-center .chat-input-wrapper,
+.night #column-center .input-message-container {
+  border: 1px solid rgba(190, 170, 255, .16);
+  border-radius: 20px;
+  background: rgba(31, 24, 49, .94);
+  box-shadow: 0 8px 28px rgba(5, 3, 14, .22);
+}
+
+.night #column-center .btn-send {
+  background: linear-gradient(135deg, #a78bfa, #7650d5) !important;
+  box-shadow: 0 4px 16px rgba(139, 92, 246, .3);
+}
+
+.night #column-center .bubble .message,
+.night #column-center .bubble-content {
+  border-radius: 17px;
+}
+
+.night #column-center .bubble.is-out .message,
+.night #column-center .bubble.is-out .bubble-content {
+  background: linear-gradient(135deg, #7650c9, #5940a4);
+}
+
+.night #column-center .bubble.is-in .message,
+.night #column-center .bubble.is-in .bubble-content {
+  background: #211a32;
+}
+
+.night #column-right {
+  background: #151022;
+  border-inline-start: 1px solid rgba(190, 170, 255, .10);
+}
+
+.night .sidebar-slider-item {
+  background-color: #120e20;
+}
+
+.night .sidebar-header,
+.night .chatlist-chat,
+.night .chat-input-wrapper,
+.night .input-message-container {
+  transition: background-color .2s ease, border-color .2s ease, box-shadow .2s ease;
+}
+
+@media (max-width: 600px) {
+  .night #column-left .chatlist-chat {
+    border-radius: 12px;
+    margin-inline: 5px;
+    width: calc(100% - 10px);
+  }
+
+  .night #column-center .chat-input-wrapper,
+  .night #column-center .input-message-container {
+    border-radius: 17px;
+  }
+}
